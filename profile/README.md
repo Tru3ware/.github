@@ -1,93 +1,25 @@
-<!--
-  README da True Ltda.
-  Página da organização True-Ltda no GitHub.
-  Visual: segue o perfil do Yang (github.com/yanghyperx) e o True Design System (design-system/DESIGN-SYSTEM.md).
-  Imagens de produto vêm do repositório público True-Ltda/true-download-releases (pasta assets).
--->
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/True-Ltda/.github/main/brand/shin.svg" alt="真" width="96" />
-</p>
-
-<h1 align="center">True</h1>
-
-<p align="center">
-  <b>Software verdadeiro para Windows.</b><br/>
-  Rápido, bonito e no seu controle.
+  <a href="https://true-ltda.github.io/"><img src="https://raw.githubusercontent.com/Tru3ware/.github/main/profile/assets/hero.gif" width="900" alt="Trueware: gerenciador de downloads e otimizador para quem joga no PC"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/True-Ltda/true-download-releases/releases/latest"><img alt="Baixar o True Download" src="https://img.shields.io/badge/BAIXAR%20O%20TRUE-FFFFFF?style=for-the-badge&logo=windows&logoColor=black" /></a>
-  <a href="https://github.com/True-Ltda"><img alt="Ver os projetos" src="https://img.shields.io/badge/VER%20OS%20PROJETOS-000000?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/Tru3ware/true-download-releases"><img src="https://raw.githubusercontent.com/Tru3ware/.github/main/profile/assets/app-download.png" width="440" alt="Trueware Download"></a>
+  <a href="https://github.com/Tru3ware/trueware-optimizer-releases"><img src="https://raw.githubusercontent.com/Tru3ware/.github/main/profile/assets/app-optimizer.png" width="440" alt="Trueware Optimizer"></a>
 </p>
-
-<p align="center"><img src="https://raw.githubusercontent.com/True-Ltda/true-download-releases/main/assets/divider.svg" alt="" width="100%" /></p>
-
-<h3 align="center">QUEM SOMOS</h3>
 
 <p align="center">
-  A <b>True Ltda</b> faz apps para Windows 10 e 11 que mostram a verdade sobre o seu computador.
+  <img src="https://raw.githubusercontent.com/Tru3ware/.github/main/profile/assets/premium.png" width="900" alt="Premium: pague só pelo app que você usa">
 </p>
-
-<p align="center"><img src="https://raw.githubusercontent.com/True-Ltda/true-download-releases/main/assets/divider.svg" alt="" width="100%" /></p>
-
-<h3 align="center">PRODUTOS</h3>
 
 <p align="center">
-  <a href="https://github.com/True-Ltda/true-download-releases">
-    <img src="https://raw.githubusercontent.com/True-Ltda/true-download-releases/main/assets/main.png" alt="True Download, o gerenciador de downloads moderno para Windows" width="880" />
-  </a>
+  <img src="https://raw.githubusercontent.com/Tru3ware/.github/main/profile/assets/criadores.png" width="900" alt="Quem faz a Trueware">
 </p>
-
-<table align="center">
-  <tr>
-    <th align="left">Produto</th>
-    <th align="left">O que faz</th>
-    <th align="left">Status</th>
-  </tr>
-  <tr>
-    <td><b>真 True</b> Download</td>
-    <td>Gerenciador de downloads com torrents, extensão de navegador, retomada inteligente e atualização assinada.</td>
-    <td><a href="https://github.com/True-Ltda/true-download-releases/releases/latest"><img alt="versão" src="https://img.shields.io/github/v/release/True-Ltda/true-download-releases?label=&color=000000&style=flat-square" /></a></td>
-  </tr>
-  <tr>
-    <td><b>真 True</b> Optimizer</td>
-    <td>Otimização do Windows e de jogos, com o mesmo cuidado e a mesma régua visual.</td>
-    <td><img alt="em desenvolvimento" src="https://img.shields.io/badge/em%20desenvolvimento-1a1a1a?style=flat-square" /></td>
-  </tr>
-</table>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/True-Ltda/true-download-releases/main/assets/features.svg" alt="Rápido, Torrents, Navegador, Game Mode e Ranking" width="100%" />
+  <a href="https://github.com/yanghyperx"><img src="https://raw.githubusercontent.com/Tru3ware/.github/main/profile/assets/yang.png" width="440" alt="Yang, Engenharia"></a>
+  <a href="https://github.com/zHobbit02"><img src="https://raw.githubusercontent.com/Tru3ware/.github/main/profile/assets/victor.png" width="440" alt="Victor, Produto e Design"></a>
 </p>
-
-<p align="center"><img src="https://raw.githubusercontent.com/True-Ltda/true-download-releases/main/assets/divider.svg" alt="" width="100%" /></p>
-
-<h3 align="center">TECNOLOGIAS</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,tauri,js,html,css,supabase,githubactions,git&perline=8" alt="Rust, Tauri, JavaScript, HTML, CSS, Supabase, GitHub Actions e Git" />
+  <a href="https://true-ltda.github.io/"><img src="https://raw.githubusercontent.com/Tru3ware/.github/main/profile/assets/marca.png" width="900" alt="Trueware"></a>
 </p>
-
-<p align="center"><img src="https://raw.githubusercontent.com/True-Ltda/true-download-releases/main/assets/divider.svg" alt="" width="100%" /></p>
-
-<h3 align="center">TIME</h3>
-
-<p align="center">
-  <a href="https://github.com/yanghyperx"><img alt="Yang" src="https://img.shields.io/badge/YANG-ENGENHARIA-000000?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <img alt="Victor" src="https://img.shields.io/badge/VICTOR-PRODUTO%20%26%20DESIGN-1a1a1a?style=for-the-badge&logo=github&logoColor=white" />
-</p>
-
-<p align="center"><img src="https://raw.githubusercontent.com/True-Ltda/true-download-releases/main/assets/divider.svg" alt="" width="100%" /></p>
-
-<h3 align="center">CONECTE-SE</h3>
-
-<p align="center">
-  <a href="https://github.com/True-Ltda"><img alt="GitHub" src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://github.com/True-Ltda/true-download-releases/issues"><img alt="Suporte" src="https://img.shields.io/badge/SUPORTE-1a1a1a?style=for-the-badge&logo=githubsponsors&logoColor=white" /></a>
-  <!-- [EDITE] Discord:
-  <a href="COLE_AQUI_O_LINK_DO_DISCORD"><img alt="Discord" src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
-  -->
-</p>
-
-<p align="center"><sub>真 · True Ltda · 2026</sub></p>
