@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Tru3ware/true-download-releases"><img src="https://raw.githubusercontent.com/Tru3ware/.github/main/profile/assets/app-download.png" width="440" alt="True Download Manager"></a>
-  <a href="https://github.com/Tru3ware/trueware-optimizer-releases"><img src="https://raw.githubusercontent.com/Tru3ware/.github/main/profile/assets/app-optimizer.png" width="440" alt="True Optimizer"></a>
+  <a href="https://github.com/Tru3ware/true-download-releases"><img src="https://raw.githubusercontent.com/Tru3ware/.github/main/profile/assets/app-download.png" width="410" alt="True Download Manager"></a>
+  <a href="https://github.com/Tru3ware/trueware-optimizer-releases"><img src="https://raw.githubusercontent.com/Tru3ware/.github/main/profile/assets/app-optimizer.png" width="410" alt="True Optimizer"></a>
 </p>
 
 <p align="center">
@@ -16,8 +16,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/yanghyperx"><img src="https://raw.githubusercontent.com/Tru3ware/.github/main/profile/assets/yang.png" width="440" alt="Yang, Engenharia"></a>
-  <a href="https://github.com/zHobbit02"><img src="https://raw.githubusercontent.com/Tru3ware/.github/main/profile/assets/victor.png" width="440" alt="Victor, Produto e Design"></a>
+  <a href="https://github.com/yanghyperx"><img src="https://raw.githubusercontent.com/Tru3ware/.github/main/profile/assets/yang.png" width="410" alt="Yang, Engenharia"></a>
+  <a href="https://github.com/zHobbit02"><img src="https://raw.githubusercontent.com/Tru3ware/.github/main/profile/assets/victor.png" width="410" alt="Victor, Produto e Design"></a>
 </p>
 
 <p align="center">
