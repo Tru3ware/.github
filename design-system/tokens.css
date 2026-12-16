@@ -1,6 +1,6 @@
 /*
-  True Design System (TDS) — tokens v1.0
-  Fonte: brand kit True (artifact 9BAX5F, 23 nov 2026) e perfil yanghyperx.
+  Trueware Design System (TDS) — tokens v1.1
+  Fonte: brand kit Trueware (artifact 9BAX5F, 23 nov 2026) e perfil yanghyperx.
   Uso: <link rel="stylesheet" href="tokens.css"> e <html data-theme="dark|light">.
   Regra: produtos novos importam este arquivo e NÃO criam cores fora dele,
   exceto --accent (opcional, ver DESIGN-SYSTEM.md).
@@ -11,8 +11,8 @@
   --bg: #000000;
   --bg-1: #0a0a0a;          /* superfície, cards */
   --bg-2: #141414;          /* hover, campos */
-  --line: #1f1f1f;          /* borda sutil */
-  --line-2: #323232;        /* borda de controle */
+  --line: #1f1f1f;          /* trilhos e guias, nunca contorno */
+  --line-2: #323232;        /* trilho de controle, nunca contorno */
   --fg: #ffffff;            /* título, texto principal */
   --fg-1: #c4c4c4;          /* corpo (12:1 sobre #000) */
   --fg-2: #808080;          /* metadados (5,3:1) */
@@ -38,6 +38,13 @@
   --bad: #ef4444;
   --bad-solid: #d33b3b;     /* fundo de ação destrutiva */
   --on-bad: #ffffff;
+
+  /* ---------- Superfície: vidro líquido, nunca linhas finas ---------- */
+  --glass: linear-gradient(180deg, rgba(255,255,255,.12) 0%, rgba(255,255,255,.04) 48%, rgba(255,255,255,.07) 100%);
+  --glass-hi: linear-gradient(180deg, rgba(255,255,255,.17) 0%, rgba(255,255,255,.06) 48%, rgba(255,255,255,.09) 100%);
+  --glass-edge: inset 0 1.5px 1px -.5px rgba(255,255,255,.45), inset 0 -1px 1px rgba(255,255,255,.1), inset 0 0 14px rgba(255,255,255,.05);
+  --glass-drop: 0 10px 28px -12px rgba(0,0,0,.75);
+  --glass-blur: blur(14px) saturate(170%);
 
   /* ---------- Forma ---------- */
   --radius-sm: 6px;         /* código, chips pequenos */
@@ -113,6 +120,12 @@
   --warn: #b45309;
   --bad: #c62828;
 }
+:root[data-theme="light"], :root[data-theme="sand"] {
+  --glass: linear-gradient(180deg, rgba(255,255,255,.95), rgba(244,244,244,.8) 55%, rgba(250,250,250,.9));
+  --glass-hi: linear-gradient(180deg, #fff, rgba(255,255,255,.9));
+  --glass-edge: inset 0 1.5px 1px -.5px #fff, inset 0 -1px 2px rgba(0,0,0,.06);
+  --glass-drop: 0 8px 22px -12px rgba(0,0,0,.28), 0 1px 3px rgba(0,0,0,.06);
+}
 
 /* ---------- Temas extras (Premium) — mesmas chaves, só valores ---------- */
 :root[data-theme="graphite"] {
@@ -159,7 +172,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Foco visível obrigatório (o app da True ainda não tinha isso: ver auditoria) */
+/* Foco visível obrigatório (o primeiro app ainda não tinha isso: ver auditoria) */
 :focus-visible {
   outline: 2px solid var(--fg);
   outline-offset: 3px;
@@ -187,25 +200,27 @@ body {
   height: 38px;
   padding: 0 18px;
   border-radius: var(--radius-pill);
-  border: 1px solid var(--line-2);
-  background: none;
+  border: 0;
+  background: var(--glass);
+  box-shadow: var(--glass-edge), var(--glass-drop);
+  backdrop-filter: var(--glass-blur);
   color: var(--fg);
   font: 500 13px var(--font-sans);
   cursor: pointer;
-  transition: background var(--d-fast) var(--ease), border-color var(--d-fast) var(--ease), transform var(--d-fast) var(--ease);
+  transition: background var(--d-fast) var(--ease), transform var(--d-fast) var(--ease);
 }
-.tds-btn:hover { background: var(--bg-2); border-color: var(--fg-3); }
+.tds-btn:hover { background: var(--glass-hi); }
 .tds-btn:active { transform: scale(.97); }
-.tds-btn--primary { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.tds-btn--primary { background: var(--accent); color: var(--on-accent); }
 .tds-btn--primary:hover { opacity: .86; background: var(--accent); }
-.tds-btn--ghost { border-color: transparent; color: var(--fg-2); }
-.tds-btn--premium { background: var(--gold-grad); color: var(--on-gold); border-color: transparent; }
-.tds-btn--danger { background: var(--bad-solid); color: var(--on-bad); border-color: var(--bad-solid); }
+.tds-btn--ghost { background: none; box-shadow: none; color: var(--fg-2); }
+.tds-btn--premium { background: var(--gold-grad); color: var(--on-gold); }
+.tds-btn--danger { background: var(--bad-solid); color: var(--on-bad); }
 
 .tds-card {
-  border: 1px solid var(--line);
   border-radius: var(--radius);
-  background: var(--bg-1);
+  background: var(--glass), var(--bg-1);
+  box-shadow: var(--glass-edge), var(--glass-drop);
   padding: var(--s-5);
   min-width: 0;
 }
@@ -220,7 +235,7 @@ body {
   font-size: 11.5px;
   font-weight: 600;
   color: var(--gold-ink);
-  border: 1px solid color-mix(in srgb, var(--gold) 60%, transparent);
+  box-shadow: inset 0 1.5px 1px -.5px rgba(255,240,190,.9), inset 0 -2px 4px rgba(120,80,0,.25);
   background: linear-gradient(120deg, color-mix(in srgb, var(--gold) 16%, transparent), color-mix(in srgb, var(--gold) 4%, transparent));
 }
 

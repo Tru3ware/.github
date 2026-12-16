@@ -2,13 +2,13 @@
   <img src="../brand/shin.svg" alt="真" width="72" />
 </p>
 
-<h1 align="center">True Design System</h1>
+<h1 align="center">Trueware Design System</h1>
 
-<p align="center"><b>Uma régua para todos os produtos da True Ltda.</b><br/>Monocromático, rápido, no controle de quem usa.</p>
+<p align="center"><b>Uma régua para todos os produtos da Trueware.</b><br/>Monocromático, rápido, no controle de quem usa.</p>
 
 <p align="center">
-  <img alt="versão" src="https://img.shields.io/badge/TDS-v1.0-000000?style=for-the-badge" />
-  <img alt="base" src="https://img.shields.io/badge/BASE-TRUE%20DOWNLOAD%200.2.16-1a1a1a?style=for-the-badge" />
+  <img alt="versão" src="https://img.shields.io/badge/TDS-v1.1-000000?style=for-the-badge" />
+  <img alt="base" src="https://img.shields.io/badge/BASE-TRUE%20DOWNLOAD%20MANAGER%200.2.16-1a1a1a?style=for-the-badge" />
   <img alt="Premium" src="https://img.shields.io/badge/PREMIUM-OURO-f5c542?style=for-the-badge&labelColor=1a1203" />
 </p>
 
@@ -16,7 +16,7 @@
 
 ## Por que existe
 
-O True Download criou uma identidade forte sem documentá-la: o símbolo 真, o preto absoluto, o ouro reservado ao Premium e uma curva de movimento única. Este documento extrai essas decisões do brand kit do True Download e da estética do perfil do Yang, corrige o que a auditoria reprovou e transforma tudo em regras que qualquer produto novo (True Optimizer e os próximos) segue desde o primeiro dia.
+O True Download Manager criou uma identidade forte sem documentá-la: o símbolo 真, o preto absoluto, o ouro reservado ao Premium e uma curva de movimento única. Este documento extrai essas decisões do brand kit e da estética do perfil do Yang, corrige o que a auditoria reprovou e transforma tudo em regras que qualquer produto novo (True Optimizer e os próximos) segue desde o primeiro dia.
 
 **Arquivos**
 
@@ -41,6 +41,22 @@ O True Download criou uma identidade forte sem documentá-la: o símbolo 真, o 
 
 ## 2. Marca
 
+### Nomes: a empresa é Trueware, os produtos são True
+
+| O quê | Nome | Onde aparece |
+|---|---|---|
+| Empresa | **Trueware** (Trueware Ltda) | Site, rodapés, editor no Windows, copyright, conta, perfil no GitHub |
+| Gerenciador de downloads | **True Download Manager** | Janela, instalador, atalhos, extensão, textos sobre o app |
+| Otimizador | **True Optimizer** | Janela, instalador, atalhos, textos sobre o app |
+| Próximos produtos | **True + a função, em inglês** | Igual aos outros |
+
+O teste: se a pessoa **instala**, é True. Se a pessoa **contrata, paga ou entra com a conta**, é Trueware.
+
+- Recurso segue o produto: True Game Mode. A conta é da empresa: conta Trueware.
+- Na primeira menção, o nome completo. Depois, "o app".
+- **Não:** Trueware Download, Trueware Optimizer, só "True" como nome, TrueWare, True Ware, TRUEWARE, monograma TW.
+- Nomes técnicos antigos continuam onde trocar quebraria instalações: pastas de dados, executáveis, identificadores e o arquivo `Trueware-Setup.exe`.
+
 ### Símbolo
 
 O kanji **真** (*shin*, "verdadeiro, genuíno"), em traço único de espessura 6, pontas e junções arredondadas, dentro de um quadrado com raio de **32% do lado**.
@@ -57,10 +73,10 @@ O kanji **真** (*shin*, "verdadeiro, genuíno"), em traço único de espessura 
 ### Assinaturas
 
 ```
-真  True                 ← marca-mãe, peso 600
-真  True Download        ← "True" 600 + produto 400 em --fg-2
+真  Trueware                ← empresa, peso 600
+真  True Download Manager   ← "True" 600 + função 400 em --fg-2
 真  True Optimizer
-真  True <Produto>       ← todo produto novo segue este molde
+真  True <Função>           ← todo produto novo segue este molde
 ```
 
 O nome do produto nunca ganha logo próprio. O que diferencia os produtos é o nome, não o símbolo.
@@ -78,8 +94,8 @@ Todas as cores vivem em [`tokens.css`](tokens.css). Produto novo **não cria hex
 | `--bg` | `#000000` | Fundo | |
 | `--bg-1` | `#0a0a0a` | Superfície, cards | |
 | `--bg-2` | `#141414` | Hover, campos | |
-| `--line` | `#1f1f1f` | Borda sutil | |
-| `--line-2` | `#323232` | Borda de controle | |
+| `--line` | `#1f1f1f` | Trilho de progresso, guias de diagrama. Nunca contorno | |
+| `--line-2` | `#323232` | Trilho de controle. Nunca contorno | |
 | `--fg` | `#ffffff` | Títulos, texto principal | 21:1 |
 | `--fg-1` | `#c4c4c4` | Corpo | 12,0:1 |
 | `--fg-2` | `#808080` | Metadados | 5,3:1 |
@@ -117,7 +133,7 @@ Onde o ouro aparece: selo verificado, pílula do plano, etiqueta PRO, botão "Se
 | `--bad` | `#ef4444` | `#c62828` | Erro crítico |
 | `--bad-solid` | `#d33b3b` | `#d33b3b` | Fundo do botão destrutivo |
 
-Cor nunca é o único sinal. Erro também usa forma (borda tracejada) e texto.
+Cor nunca é o único sinal. Erro também usa forma (tipo do arquivo apagado) e texto.
 
 ### Temas Premium
 
@@ -149,11 +165,21 @@ Fonte do sistema, para parecer parte do Windows 11.
 | `--fs-body-lg` | 15 / 400 | Corpo de site e documentação |
 | `--fs-quote` | 40 / 600, `-.03em` | Frase de marca em site |
 
-Nada abaixo de 11 px. O app do True Download tinha 23 tamanhos; produtos novos usam só esta escala.
+Nada abaixo de 11 px. O app do True Download Manager tinha 23 tamanhos; produtos novos usam só esta escala.
 
 ---
 
 ## 5. Espaço, forma e camadas
+
+### Superfície: vidro líquido, nunca linhas finas
+
+Nenhum contorno de 1 px em botão, card, campo, aba, chip, janela, tabela ou divisor. A forma vem de volume:
+
+- **Preenchimento** fosco translúcido (`--glass`), mais claro no hover (`--glass-hi`).
+- **Borda que brilha por dentro** (`--glass-edge`): luz no topo e reflexo leve embaixo.
+- **Sombra suave** (`--glass-drop`) que descola do fundo, com `--glass-blur` por trás.
+- Ativo é branco com brilho. Premium é vidro dourado. Listas separam por espaço ou faixa alternada.
+- Sem brilho colorido. Exceções: anel de foco de 2 px e guias de diagrama.
 
 - **Espaço:** base 4 (`--s-1` 4 px … `--s-20` 80 px). Gap de grade 12, padding de card 20, entre seções 64.
 - **Grupos:** separar grupos de controles com 16 px; dentro do grupo, 6–8 px.
@@ -185,7 +211,7 @@ Classes base em `tokens.css`. Cada produto pode reescrever o HTML, mas mantém a
 | Componente | Classe | Regras |
 |---|---|---|
 | Botão | `tds-btn` + `--primary` `--ghost` `--premium` `--danger` | Pílula, 38 px de altura. Um só primário por área |
-| Card | `tds-card` | Borda `--line`, fundo `--bg-1`; hover clareia o card inteiro |
+| Card | `tds-card` | Vidro (`--glass`), sem contorno; hover clareia o card inteiro |
 | Eyebrow | `tds-eyebrow` | Rótulo acima de título ou número |
 | Pílula Premium | `tds-pill-premium` | Só para plano pago |
 | Progresso | `tds-progress` com `<i style="--p:62%">` | 3 px, cor `--accent` |
@@ -195,7 +221,7 @@ Classes base em `tokens.css`. Cada produto pode reescrever o HTML, mas mantém a
 
 **Ícones:** um ícone = uma consequência. O X só "tira da lista". Cancelar usa quadrado (parar), desagendar usa relógio riscado.
 
-**Estado por forma:** cheio = concluído, tracejado = erro, relógio = agendado.
+**Estado por forma:** cheio = concluído, apagado = erro, relógio = agendado.
 
 ---
 
@@ -210,7 +236,7 @@ Classes base em `tokens.css`. Cada produto pode reescrever o HTML, mas mantém a
 | Download cancelado. Desfazer | Operação abortada com sucesso!!! |
 
 - Uma linha por mensagem, sem exclamação, sem jargão técnico.
-- Português (pt-BR) como idioma-base; produtos saem com os 8 idiomas do True Download quando possível.
+- Português (pt-BR) como idioma-base; produtos saem com os 8 idiomas do True Download Manager quando possível.
 - Botões em verbo no infinitivo: "Adicionar", "Instalar", "Seja Premium".
 - Em materiais de marca (README, banners), títulos de seção em **CAIXA-ALTA** espaçada, como no perfil do Yang.
 
@@ -232,12 +258,12 @@ Classes base em `tokens.css`. Cada produto pode reescrever o HTML, mas mantém a
 
 1. Copie `tokens.css` para o projeto e importe antes de qualquer CSS.
 2. Use `<html data-theme="dark">` como padrão; ofereça `light` grátis e os temas Premium pagos.
-3. Assinatura: `真 True <Produto>`. Ícone do app é o símbolo 真, sem variação.
+3. Assinatura: `真 True <Função>`. Ícone do app é o símbolo 真, sem variação.
 4. Escolha **um** gesto grande para a tela principal (o número que importa).
 5. Marque com ouro só o que é pago.
 6. Passe a lista de acessibilidade da seção 9 antes de cada release.
-7. README de releases segue o molde do [README da True Ltda](../profile/README.md): capa, botão BAIXAR, badges, seções em caixa-alta.
+7. README de releases segue o molde do [perfil da Trueware](../profile/README.md): capa com o buraco negro, botão de baixar, telas reais e perguntas.
 
 ---
 
-<p align="center"><sub>真 · True Ltda · TDS v1.0 · nov 2026</sub></p>
+<p align="center"><sub>真 · Trueware Ltda · TDS v1.1 · dez 2026</sub></p>

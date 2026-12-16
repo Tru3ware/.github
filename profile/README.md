@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://true-ltda.github.io/"><img src="https://raw.githubusercontent.com/Tru3ware/.github/main/profile/assets/hero.gif" width="900" alt="Trueware: gerenciador de downloads e otimizador para quem joga no PC"></a>
+  <a href="https://tru3ware.github.io/"><img src="https://raw.githubusercontent.com/Tru3ware/.github/main/profile/assets/hero.webp" width="900" alt="Trueware: True Download Manager e True Optimizer para Windows"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Tru3ware/true-download-releases"><img src="https://raw.githubusercontent.com/Tru3ware/.github/main/profile/assets/app-download.png" width="440" alt="Trueware Download"></a>
-  <a href="https://github.com/Tru3ware/trueware-optimizer-releases"><img src="https://raw.githubusercontent.com/Tru3ware/.github/main/profile/assets/app-optimizer.png" width="440" alt="Trueware Optimizer"></a>
+  <a href="https://github.com/Tru3ware/true-download-releases"><img src="https://raw.githubusercontent.com/Tru3ware/.github/main/profile/assets/app-download.png" width="440" alt="True Download Manager"></a>
+  <a href="https://github.com/Tru3ware/trueware-optimizer-releases"><img src="https://raw.githubusercontent.com/Tru3ware/.github/main/profile/assets/app-optimizer.png" width="440" alt="True Optimizer"></a>
 </p>
 
 <p align="center">
@@ -21,5 +21,5 @@
 </p>
 
 <p align="center">
-  <a href="https://true-ltda.github.io/"><img src="https://raw.githubusercontent.com/Tru3ware/.github/main/profile/assets/marca.png" width="900" alt="Trueware"></a>
+  <a href="https://tru3ware.github.io/"><img src="https://raw.githubusercontent.com/Tru3ware/.github/main/profile/assets/marca.png" width="900" alt="Trueware"></a>
 </p>
